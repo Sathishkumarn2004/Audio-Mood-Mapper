@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mood Music Visualizer</title>
+  <link rel="stylesheet" href="Project.css"/>
+</head>
+<body>
+  <header>
+    <h1>Audio Mood Mapper</h1>
+    <p>Pick a mood and press Play to match your vibe!</p>
+  </header>
+
+  <section class="controls">
+    <label for="moodSelect">Choose Mood:</label>
+    <select id="moodSelect">
+      <option value="" disabled selected>-- Select --</option>
+      <option value="happy">😊 Happy</option>
+      <option value="calm">🌺 Calm</option>
+      <option value="focused">🎯 Focused</option>
+      <option value="energetic">⚡ Energetic</option>
+    </select>
+    <div class="buttons">
+      <button id="playBtn">▶ Play</button>
+      <button id="stopBtn">⏹ Stop</button>
+    </div>
+    <p id="moodNote" class="note"></p>
+  </section>
+
+  <!-- Audio elements -->
+  <audio id="happyAudio" src="./Mudhal Nee ring.mp3" preload="none"></audio>
+  <audio id="calmAudio" src="./0576. Winning - AShamaluevMusic.mp3" preload="none"></audio>
+  <audio id="focusedAudio" src="./0577. Strength - AShamaluevMusic.mp3" preload="none"></audio>
+  <audio id="energeticAudio" src="./0587-New-Year-is-Coming-AShamaluevMusic.mp3" preload="none"></audio>
+
+  <canvas id="visualizer"></canvas>
+
+  <footer>
+    <p>Made with ❤️ using HTML, CSS, and JS</p>
+  </footer>
+
+  <script src="Project.js"></script>
+</body>
+</html>
